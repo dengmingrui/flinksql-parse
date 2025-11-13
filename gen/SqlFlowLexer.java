@@ -1,4 +1,4 @@
-// Generated from /Users/dengmingrui/github/flinkdome/src/main/antlr4/SqlFlowLexer.g4 by ANTLR 4.13.2
+
 import org.antlr.v4.runtime.Lexer;
 import org.antlr.v4.runtime.CharStream;
 import org.antlr.v4.runtime.Token;

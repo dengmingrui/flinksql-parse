@@ -1,4 +1,4 @@
-// Generated from /Users/dengmingrui/github/flinkdome/src/main/java/com/example/lineage/parser/SqlFlowLexer.g4 by ANTLR 4.13.2
+
 package com.example.lineage.parser;
 import org.antlr.v4.runtime.Lexer;
 import org.antlr.v4.runtime.CharStream;
