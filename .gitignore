@@ -1,0 +1,11 @@
+# Created by .ignore support plugin (hsz.mobi)
+.idea
+*/*.iml
+*.iml
+.mvn
+docs/
+
+**/target/
+.flattened-pom.xml
+**/.flattened-pom.xml
+*/.flattened-pom.xml
